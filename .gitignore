@@ -1,4 +1,8 @@
 __pycache__/
 *.pyc
-.env
+.pytest_cache/
 video-understanding/
+references/interests.md
+*.local.md
+.env
+.venv/
